@@ -1,7 +1,7 @@
 ### Hi, I'm Xuanhao 👋
 
-- 🎓 Speech enhancement & audio processing @ HDU  
-- 🔊 Deep learning for speech enhancement  
-- 👨‍💻 Incoming Audio & Video Development Engineer  
-- 🌱 Learning C/C++, Python, audio/video codecs, and real-time systems  
-- 💡 Passionate about open-source and engineering craftsmanship  
+- 👨‍💻 Audio & Video Development Engineer
+- 🎓 Background in speech enhancement and deep learning @ HDU
+- 🔊 Working on embedded multimedia and real-time audio/video systems
+- 🤖 Exploring AI agents and AI-native software engineering
+- 💡 Passionate about open source, engineering craftsmanship, and continuous learning
